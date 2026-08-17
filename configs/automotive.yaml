@@ -1,0 +1,13 @@
+name: Automotive
+entity_name: Vehicle
+zone_name: Vehicle Display
+dwell_seconds: 10.0
+deep_dwell_seconds: 35.0
+metrics:
+  primary: Vehicle Interest
+  conversion: Test-Drive Intent Proxy
+  operational: Sales Assistance Opportunity
+recommendations:
+  high_intent_low_stock: Route high-intent leads to available units or alternatives.
+  high_dwell_low_conversion: Prompt sales assistance or test-drive invitation.
+  high_engagement: Prioritize this vehicle for active sales follow-up.

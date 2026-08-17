@@ -1,0 +1,13 @@
+name: Fashion
+entity_name: Garment / Collection
+zone_name: Rack
+dwell_seconds: 4.0
+deep_dwell_seconds: 12.0
+metrics:
+  primary: Style Interest
+  conversion: Try-to-Buy Proxy
+  operational: Staff Opportunity
+recommendations:
+  high_intent_low_stock: Check size/color availability and replenish the rack.
+  high_dwell_low_conversion: Review sizing, price, display, or fitting-room friction.
+  high_engagement: Highlight the collection and monitor fitting-room conversion.

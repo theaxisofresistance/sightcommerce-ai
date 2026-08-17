@@ -1,0 +1,3 @@
+entity_id,entity_name,stock,price,conversion_count
+zone_a,Product A,8,18000,6
+zone_b,Product B,22,25000,3

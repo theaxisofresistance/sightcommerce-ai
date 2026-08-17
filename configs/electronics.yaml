@@ -1,0 +1,13 @@
+name: Electronics
+entity_name: Device
+zone_name: Demo Area
+dwell_seconds: 6.0
+deep_dwell_seconds: 20.0
+metrics:
+  primary: Demo Interest
+  conversion: Assisted Conversion
+  operational: Comparison Friction
+recommendations:
+  high_intent_low_stock: Verify demo inventory and sellable stock.
+  high_dwell_low_conversion: Investigate price/value positioning or comparison-out behavior.
+  high_engagement: Allocate sales assistance to this demo zone.

@@ -1,0 +1,13 @@
+name: Grocery
+entity_name: Product
+zone_name: Shelf
+dwell_seconds: 3.0
+deep_dwell_seconds: 8.0
+metrics:
+  primary: Demand Intent
+  conversion: Purchase Conversion
+  operational: Stockout Risk
+recommendations:
+  high_intent_low_stock: Prioritize shelf restock.
+  high_dwell_low_conversion: Review price, placement, or availability.
+  high_engagement: Consider increasing shelf capacity or replenishment frequency.
