@@ -1,6 +1,6 @@
 streamlit>=1.37
 ultralytics>=8.3
-opencv-python>=4.10
+opencv-python-headless
 numpy>=1.26
 pandas>=2.2
 plotly>=5.24
